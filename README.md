@@ -168,3 +168,72 @@ Bot przetwarza tylko tekst wpisany w komendzie. Nie czyta innych wiadomości (ni
 | GRU | 0.577 | 0.565 | **0.582** | 0.571 | 80 | 0.36 |
 
 Szczegóły i wnioski są w `RAPORT.md`.
+
+---
+
+# Ekstrakcja informacji z polskich tekstów (NER, NEL/NED, relacje, zdarzenia)
+
+Encje (PER, ORG, LOC, DATE, MONEY, PERCENT), linkowanie do Wikidata (QID albo `NIL`), relacje i zdarzenia.
+
+## Pliki
+
+- `extract.py`: kod i CLI.
+- `ekstrakcja_informacji.ipynb`: eksperymenty.
+- `RAPORT_IE.md`: raport.
+- `data/`: teksty (`documents.jsonl`), oznaczenia (`gold.jsonl`) i cache Wikidata.
+- `results/`: wyniki i porównania.
+
+## Uruchomienie
+
+```bash
+source .venv/bin/activate
+pip install -r requirements.txt
+python -c "import stanza; stanza.download('pl')"   # model Stanzy, jednorazowo
+
+python extract.py --input data/documents.jsonl --output results.jsonl --model spacy
+python extract.py --input tekst.txt --output wyniki.csv --model stanza
+python extract.py --text "Comarch otworzył biuro w Krakowie." --model rules
+python extract.py --compare rules,spacy,stanza --output porownanie.csv
+```
+
+| Opcja | Opis |
+| --- | --- |
+| `--input` | `.txt`, `.json` albo `.jsonl` |
+| `--text` | pojedynczy tekst |
+| `--output` | `.jsonl`, `.json` albo `.csv` (bez tej opcji wynik idzie na ekran) |
+| `--model` | `rules`, `spacy` (domyślnie), `stanza` |
+| `--linking` | `context` (domyślnie), `first`, `none` |
+| `--compare` | porównanie metod NER na teście |
+
+Notatnik z cache Wikidata wykonuje się w około 30 s.
+
+## Format wyniku
+
+```json
+{"id": "d001", "text": "...",
+ "entities": [{"text": "Krakowie", "type": "LOC", "start": 79, "end": 87, "base": "Kraków",
+               "qid": "Q31487", "label": "Kraków", "description": "...", "candidates": ["Q31487", "..."]},
+              {"text": "2 miliony złotych", "type": "MONEY", "start": 46, "end": 63,
+               "value": {"amount": 2000000, "currency": "PLN"}}],
+ "relations": [{"head": "Comarch", "relation": "siedziba_w", "tail": "Krakowie", "head_start": 6, "tail_start": 27}],
+ "events": [{"event_type": "INVESTMENT", "trigger": "zainwestowała", "organization": "Comarch",
+             "amount": 2000000, "currency": "PLN", "location": "Kraków", "date": "2026-05-15"}]}
+```
+
+Nieznana nazwa dostaje `"qid": "NIL"`, a brakujący argument zdarzenia `null`.
+
+## Zasady oznaczania
+
+- DATE obejmuje „roku” / „r.”, ale bez przyimka; data bez roku dostaje `null`.
+- „firma”, „spółka” nie należą do nazwy, chyba że są jej częścią („Bank Pekao”).
+- Relacje: `pracuje_w`, `siedziba_w`, `przejęła`. Zdarzenia: `INVESTMENT`, `OPENING`, `HIRING`.
+
+## Wyniki (test)
+
+| NER PER/ORG/LOC | F1 | ms / tekst |
+| --- | --- | --- |
+| reguły | 0.863 | 0.1 |
+| spaCy | 0.761 | 2.8 |
+| **Stanza** | **0.931** | 27.9 |
+
+Daty, kwoty i procenty: reguły, F1 1.0. Linkowanie: context 0.846, first 0.679. Szczegóły są w `RAPORT_IE.md`.

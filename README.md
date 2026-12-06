@@ -237,3 +237,46 @@ Nieznana nazwa dostaje `"qid": "NIL"`, a brakujący argument zdarzenia `null`.
 | **Stanza** | **0.931** | 27.9 |
 
 Daty, kwoty i procenty: reguły, F1 1.0. Linkowanie: context 0.846, first 0.679. Szczegóły są w `RAPORT_IE.md`.
+
+---
+
+# Transformery: Encoder-only, Decoder-only, Encoder–Decoder
+
+Porównanie trzech rodzin Transformerów (Hugging Face, lokalnie na CPU): charakterystyka, tokenizacja, zadania, QA, attention, parametry generowania i wydajność.
+
+## Pliki
+
+- `transformery.ipynb`: cały kod i wyniki.
+- `RAPORT_TRANSFORMERY.md`: raport.
+- `data/lab5.json`: teksty i pytania testowe.
+- `results/lab5/`: tabele wyników (CSV).
+- `report/attention_*.png`: mapy attention.
+
+## Modele
+
+| Rodzina | Modele |
+| --- | --- |
+| Encoder-only | `allegro/herbert-base-cased`, `Voicelab/herbert-base-cased-sentiment`, `deepset/xlm-roberta-base-squad2` |
+| Decoder-only | `Qwen/Qwen2.5-0.5B-Instruct`, `Qwen/Qwen2.5-1.5B-Instruct` |
+| Encoder–Decoder | `bigscience/mt0-base`, `gsarti/opus-mt-tc-en-pl`, `sshleifer/distilbart-cnn-12-6` |
+
+## Uruchomienie
+
+```bash
+source .venv/bin/activate
+pip install -r requirements.txt
+jupyter notebook transformery.ipynb
+```
+
+Za pierwszym razem modele (ok. 10 GB) pobierają się z Hugging Face. Jeśli pobieranie stoi w miejscu, pomaga `export HF_HUB_DISABLE_XET=1` przed startem Jupytera. Z pobranymi modelami cały notatnik wykonuje się w około 9 minut na CPU.
+
+## Wyniki (QA z kontekstem, 32 pytania)
+
+| Model | Exact Match | F1 |
+| --- | --- | --- |
+| **XLM-R (encoder)** | **1.000** | **1.000** |
+| Qwen2.5-0.5B (decoder) | 0.469 | 0.727 |
+| Qwen2.5-1.5B (decoder) | 0.500 | 0.805 |
+| mT0 (encoder–decoder) | 0.875 | 0.962 |
+
+Szczegóły są w `RAPORT_TRANSFORMERY.md`.

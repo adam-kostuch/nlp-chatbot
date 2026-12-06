@@ -1,0 +1,43 @@
+pytanie,Qwen2.5-0.5B,Qwen2.5-0.5B trafna,Qwen2.5-1.5B,Qwen2.5-1.5B trafna
+Czym jest mechanizm self-attention?,"Mechanizm self-attention to proces, który umożliwia tworzenie nowych interakcji między elementami danych w modelach inteligencji naturalnej (neuronalnych). Warto zauważyć, że nie jest jedynie używany w klasycznych modelach AI, ale również w wielu innych technologii, takich jak machine learning, big data, i even some artificial intelligence systems.
+
+Przykładowo, w",True,"Mechanizm self-attention to jest podstawą wielu modeli nauce języka, takich jak Transformer. To metoda umożliwia modelowi zrozumienie ważności elementów w tekście dla jego przeszłości i przyszłości. W tym procesie każdy wyraz (wskazuje na to jako ""self"") porównuje się z każdym innym wyrazem w tekście, aby określić, jakie informacje są ważne dla tego wy",True
+Jaka jest stolica Francji?,"Stolica Francy jest Stowarzyszenie Wielkiej Brytanii, czyli Stowarzyszenie Wielkiej Brytanii (British Commonwealth).",False,Stolica Francji to Paris.,False
+Kto napisał „Pana Tadeusza”?,"""Pan Tadeusz"" to tytuł książki, w której opisał się ziemski kulturowy zimny piękniak, który był znany jako ""Pana Tadeusza"". Takie tytuł występuje w różnych literaturach, ale najpopularniejszy jest jego wydanie przez Franciszek Kowalskiego (1925).",False,"""Pana Tadeusz"" to powieść autorstwa Józefa Ignacego Gąsiorowskiego, wydana w 1920 roku.",False
+Ile wynosi 12 razy 12?,12 razy 12 wynosi 144.,True,12 razy 12 równa się 144.,True
+Co to jest fotosynteza?,"Fotosynteza to proces, który umożliwia tworzenie nowych wizualnych obrazów z już existujących w tym samym miejscu wersjami lub modulami wideo. To może mean ""synthesis"" w języku angielskim, co oznacza ""konstrukcja"". W kontekście filmowania, fotosynteza może być używana do tworzenia nowych scenariuszy, kroków czy elementów",False,"Fotosyntezę oznacza proces, w którym rośliny i innych organizmy wydzielają z powietrza energia, która następnie przekształcą w ciepło i światło. To jest kluczowy dla życia na Ziemi, ponieważ nie ma żadnej drugiej organizmów bez roślin.",True
+Jaki jest najwyższy szczyt świata?,Maksymalny szczyt świata to 12.075 km².,False,"Najwyższy szczyt świata to Mont Blanc, który znajduje się w Francji i Niemczech. Wysokość jego szczycia wynosi 4,808 metrów na mierzonym nivale.",False
+W którym roku Polska wstąpiła do Unii Europejskiej?,Polska wstąpiła do Unii Europejskiej w 2013 roku.,False,Polska wstąpiła do Unii Europejskiej w 1995 roku.,False
+Do czego służy język Python?,"Jako asystent, nie mogę stwierdzić jednej i tylko jednej odpowiedzi na to pytanie, ponieważ języki Python są bardzo wspaniałym narzędziem dla wielu koncepcyjnych tematów. Warto pamiętać, że Python jest używany w wielu dziedzinach, takich jak programowanie, web-developing, machine learning, automatyczne procesy, interfejsy użytkownika, etc.
+
+Warto",True,"Język Python jest szeroko stosowany w wielu dziedzinach, takich jak:
+
+1. Programowanie webowe: Django, Flask, Pyramid
+
+2. Analiza danych: Pandas, NumPy, Matplotlib
+
+3. Informatyka: Scrapy, BeautifulSoup
+
+4. Automatyzacja: Selenium, PyAutoGUI
+
+5. Game development: Pygame, Panda3D
+
+6. Big data: Apache Hadoop, Spark
+
+7.",True
+Ile planet jest w Układzie Słonecznym?,"Układ Słoneczny to jedno z czterech planeta, które znajduje się na obu stronach Wielkiej Cieśnie. To jest kilka planet, ale nie ma więcej niż 4 planet w układzie Słonecznym.",False,W Układzie Słonecznym znajduje się 8 planet.,True
+Kto odkrył penicylinę?,"Penicillin, który jest znany jako ""penicilin"", był odniesiony do Polski przez polskiego chirurga i medicyna Francisza Kowalskiego w 1876 roku. Warto zauważyć, że kiedy to przeczytałem, nie miałam na myśli drugiej rzeczywistości: że Francis Kowalski był profesorem medyczny, a nie chirurgą. Zamiast",False,Penicylną baterię odkryła chemikalna firma Merck & Co w 1940 roku.,False
+Czym różni się pogoda od klimatu?,"Pogoda i klimat są podobne, ale mają różne znaczenie dla ekosistem. Pogoda to wskazuje na zachowanie climatu, co oznacza, że climate jest stabilny lub zmienia się zgodnie z pogodą. 
+
+Klimat to wskazuje na zachowanie pogody, co oznacza, że pogoda jest stabilna lub zmienia się zgodnie z klimatem. K",False,"Pogoda to obecne stan meteorologiczny, a klimat to typowy stan meteorologiczny w określonym regionie na latach. Pogoda jest jednostajną oceną, natomiast klimat to złożony stan, który obejmuje wiele elementów. Pogoda może się zmieniać razem z klimatem, ale nie są one identyczne.",True
+Jaki gaz jest niezbędny do oddychania?,"Gaz, który jest niezbędny do oddychania, to niewielka część atmosferyjnej. To jest wskazany przez kilka zasad:
+
+1. Niestety, nie jest to najważniejsze dla oddychania.
+
+2. Warto pamiętać, że oddychanie wymaga wielu gazów, takich jak:
+   - Oksztan (O₂)
+   - Nitrogala (N₂)
+   - Kup",False,"Gaz, który jest niezbędny do oddychania, to natriumhydrogenu (N2O). Jest on używany w medycynie jako anaesthesa.",False
+Co oznacza skrót AI?,"Składowe zasady inteligencji (AI) to technologia, która umożliwia komputerowi wykorzystanie informacji w różnych kierunkach, takie jak naukę, analiza danych, tworzenie tekstu i przetwarzanie tekstu. AI może być używane do rozwiązywania problemów, aby pomagać w wielu innych celach, takich jak automatyzacja procesów, szkolenia, nau",False,"Skrót AI oznacza ""Artificial Intelligence"", czyli inteligencja automatyczna.",True
+Jaka rzeka przepływa przez Warszawę?,"Rzeką przepływa przez Warszawę, a jej nazwisko to Włodawa.",False,Rzeką przepływa przez Warszawę jest Wisła.,True
+Ile minut ma jedna godzina?,Jedna godzin ma 60 minut.,True,Jedna godzina ma 60 minut.,True

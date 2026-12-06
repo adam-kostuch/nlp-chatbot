@@ -1,0 +1,874 @@
+{
+  "tokenization": [
+    {
+      "lang": "pl",
+      "text": "Warszawa jest stolicą Polski."
+    },
+    {
+      "lang": "en",
+      "text": "Warsaw is the capital of Poland."
+    },
+    {
+      "lang": "pl",
+      "text": "Konstantynopolitańczykowianeczka to jedno z najdłuższych polskich słów."
+    },
+    {
+      "lang": "en",
+      "text": "Pneumonoultramicroscopicsilicovolcanoconiosis is one of the longest English words."
+    },
+    {
+      "lang": "pl",
+      "text": "Pacjentowi podano 2,5 mg bisoprololu i zalecono kontrolę ciśnienia za 14 dni."
+    },
+    {
+      "lang": "en",
+      "text": "The patient received 2.5 mg of bisoprolol and should check blood pressure in 14 days."
+    },
+    {
+      "lang": "pl",
+      "text": "Przetwarzanie języka naturalnego wykorzystuje sieci neuronowe typu Transformer."
+    },
+    {
+      "lang": "en",
+      "text": "Natural language processing uses Transformer neural networks."
+    },
+    {
+      "lang": "pl",
+      "text": "Cena: 1 299,99 zł (rabat -15%) — oferta ważna do 31.12.2026 r."
+    },
+    {
+      "lang": "en",
+      "text": "Price: $1,299.99 (discount -15%) — offer valid until 12/31/2026."
+    },
+    {
+      "lang": "pl",
+      "text": "Zażółć gęślą jaźń, a źdźbło trawy niech połyskuje w słońcu."
+    },
+    {
+      "lang": "en",
+      "text": "The quick brown fox jumps over the lazy dog in the sunshine."
+    },
+    {
+      "lang": "pl",
+      "text": "Mechanizm self-attention oblicza wagi dla każdej pary tokenów."
+    },
+    {
+      "lang": "en",
+      "text": "The self-attention mechanism computes weights for every pair of tokens."
+    },
+    {
+      "lang": "pl",
+      "text": "Wyślij e-mail na adres jan.kowalski@example.com do godz. 17:30!"
+    },
+    {
+      "lang": "en",
+      "text": "Send an e-mail to jan.kowalski@example.com before 5:30 PM!"
+    },
+    {
+      "lang": "pl",
+      "text": "Elektroencefalografia i immunohistochemia to specjalistyczne techniki medyczne."
+    },
+    {
+      "lang": "en",
+      "text": "Electroencephalography and immunohistochemistry are specialised medical techniques."
+    },
+    {
+      "lang": "pl",
+      "text": "def podziel(tekst): return tekst.lower().split()  # Python 3.12"
+    },
+    {
+      "lang": "en",
+      "text": "def tokenize(text): return text.lower().split()  # Python 3.12"
+    },
+    {
+      "lang": "pl",
+      "text": "Najprawdopodobniej nieodwracalne zmiany klimatyczne wymuszą natychmiastowe przeciwdziałanie."
+    },
+    {
+      "lang": "en",
+      "text": "Probably irreversible climate changes will force immediate countermeasures."
+    }
+  ],
+  "mlm": [
+    {
+      "text": "Warszawa jest stolicą [MASK].",
+      "answers": [
+        "Polski"
+      ]
+    },
+    {
+      "text": "Kot pije [MASK].",
+      "answers": [
+        "mleko",
+        "wodę"
+      ]
+    },
+    {
+      "text": "Mikołaj Kopernik urodził się w [MASK].",
+      "answers": [
+        "Toruniu"
+      ]
+    },
+    {
+      "text": "W tygodniu jest siedem [MASK].",
+      "answers": [
+        "dni"
+      ]
+    },
+    {
+      "text": "Zimą często pada [MASK].",
+      "answers": [
+        "śnieg"
+      ]
+    },
+    {
+      "text": "Lekarz zbadał [MASK] i przepisał leki.",
+      "answers": [
+        "pacjenta",
+        "chorego"
+      ]
+    },
+    {
+      "text": "Programista napisał nowy [MASK] w Pythonie.",
+      "answers": [
+        "program",
+        "kod",
+        "skrypt"
+      ]
+    },
+    {
+      "text": "Kraków leży nad [MASK].",
+      "answers": [
+        "Wisłą"
+      ]
+    },
+    {
+      "text": "Pociąg odjechał ze [MASK] punktualnie.",
+      "answers": [
+        "stacji"
+      ]
+    },
+    {
+      "text": "Fryderyk Chopin urodził się w Żelazowej [MASK].",
+      "answers": [
+        "Woli"
+      ]
+    },
+    {
+      "text": "Słońce wschodzi na [MASK].",
+      "answers": [
+        "wschodzie"
+      ]
+    },
+    {
+      "text": "Do zupy dodałam szczyptę [MASK].",
+      "answers": [
+        "soli",
+        "pieprzu"
+      ]
+    },
+    {
+      "text": "Maria Skłodowska-Curie otrzymała Nagrodę [MASK].",
+      "answers": [
+        "Nobla"
+      ]
+    },
+    {
+      "text": "Rano piję filiżankę gorącej [MASK].",
+      "answers": [
+        "kawy",
+        "herbaty"
+      ]
+    },
+    {
+      "text": "Dzieci codziennie chodzą do [MASK].",
+      "answers": [
+        "szkoły",
+        "przedszkola"
+      ]
+    },
+    {
+      "text": "Pies to najlepszy przyjaciel [MASK].",
+      "answers": [
+        "człowieka"
+      ]
+    },
+    {
+      "text": "Stolicą Niemiec jest [MASK].",
+      "answers": [
+        "Berlin"
+      ]
+    }
+  ],
+  "classification": [
+    {
+      "text": "Produkt spełnił wszystkie moje oczekiwania.",
+      "label": "positive"
+    },
+    {
+      "text": "Świetna obsługa i szybka dostawa, polecam!",
+      "label": "positive"
+    },
+    {
+      "text": "Film był wzruszający, a aktorzy zagrali znakomicie.",
+      "label": "positive"
+    },
+    {
+      "text": "Hotel czysty, personel bardzo miły, na pewno wrócimy.",
+      "label": "positive"
+    },
+    {
+      "text": "Najlepsza pizza, jaką jadłem od lat.",
+      "label": "positive"
+    },
+    {
+      "text": "Telefon działa bez zarzutu, bateria trzyma dwa dni.",
+      "label": "positive"
+    },
+    {
+      "text": "Fatalna obsługa, nigdy więcej tu nie przyjdę.",
+      "label": "negative"
+    },
+    {
+      "text": "Paczka przyszła zniszczona, a sprzedawca nie odpisuje.",
+      "label": "negative"
+    },
+    {
+      "text": "Strata pieniędzy, buty rozkleiły się po tygodniu.",
+      "label": "negative"
+    },
+    {
+      "text": "Film był nudny i zdecydowanie za długi.",
+      "label": "negative"
+    },
+    {
+      "text": "Jedzenie zimne, a kelner niegrzeczny.",
+      "label": "negative"
+    },
+    {
+      "text": "Aplikacja ciągle się zawiesza i traci moje dane.",
+      "label": "negative"
+    },
+    {
+      "text": "Paczka została nadana we wtorek.",
+      "label": "neutral"
+    },
+    {
+      "text": "Sklep jest otwarty od 9 do 17.",
+      "label": "neutral"
+    },
+    {
+      "text": "Spotkanie przeniesiono na czwartek.",
+      "label": "neutral"
+    },
+    {
+      "text": "Produkt jest dostępny w trzech kolorach.",
+      "label": "neutral"
+    },
+    {
+      "text": "Instrukcja obsługi znajduje się w pudełku.",
+      "label": "neutral"
+    },
+    {
+      "text": "Pociąg do Gdańska odjeżdża z peronu drugiego.",
+      "label": "neutral"
+    }
+  ],
+  "continuation": [
+    "Rozwój sztucznej inteligencji w ostatnich latach sprawił, że",
+    "Najważniejszą zaletą pracy zdalnej jest to, że",
+    "Kraków jest jednym z najczęściej odwiedzanych miast w Polsce, ponieważ",
+    "Aby zdrowo się odżywiać, należy przede wszystkim",
+    "Zmiany klimatu są dużym problemem, ponieważ",
+    "Uczenie maszynowe polega na tym, że",
+    "W czasie wakacji najchętniej",
+    "Dobry programista powinien",
+    "Sieci neuronowe są inspirowane",
+    "Smartfony zmieniły nasze życie, ponieważ",
+    "Najlepszym sposobem na naukę języka obcego jest",
+    "Internet rzeczy to technologia, która",
+    "Bezpieczeństwo w sieci zależy przede wszystkim od tego, czy",
+    "Samochody elektryczne stają się coraz popularniejsze, ponieważ",
+    "Czytanie książek jest ważne, ponieważ"
+  ],
+  "open_qa": [
+    {
+      "question": "Czym jest mechanizm self-attention?",
+      "keywords": [
+        "token",
+        "słow",
+        "wag",
+        "element",
+        "uwag"
+      ]
+    },
+    {
+      "question": "Jaka jest stolica Francji?",
+      "keywords": [
+        "paryż"
+      ]
+    },
+    {
+      "question": "Kto napisał „Pana Tadeusza”?",
+      "keywords": [
+        "mickiewicz"
+      ]
+    },
+    {
+      "question": "Ile wynosi 12 razy 12?",
+      "keywords": [
+        "144"
+      ]
+    },
+    {
+      "question": "Co to jest fotosynteza?",
+      "keywords": [
+        "światł",
+        "tlen",
+        "dwutlen",
+        "chlorofil",
+        "glukoz"
+      ]
+    },
+    {
+      "question": "Jaki jest najwyższy szczyt świata?",
+      "keywords": [
+        "everest"
+      ]
+    },
+    {
+      "question": "W którym roku Polska wstąpiła do Unii Europejskiej?",
+      "keywords": [
+        "2004"
+      ]
+    },
+    {
+      "question": "Do czego służy język Python?",
+      "keywords": [
+        "program",
+        "aplikac",
+        "dan",
+        "skrypt"
+      ]
+    },
+    {
+      "question": "Ile planet jest w Układzie Słonecznym?",
+      "keywords": [
+        "8",
+        "osiem"
+      ]
+    },
+    {
+      "question": "Kto odkrył penicylinę?",
+      "keywords": [
+        "fleming"
+      ]
+    },
+    {
+      "question": "Czym różni się pogoda od klimatu?",
+      "keywords": [
+        "długi",
+        "średni",
+        "lat",
+        "okres"
+      ]
+    },
+    {
+      "question": "Jaki gaz jest niezbędny do oddychania?",
+      "keywords": [
+        "tlen"
+      ]
+    },
+    {
+      "question": "Co oznacza skrót AI?",
+      "keywords": [
+        "sztuczn",
+        "artificial"
+      ]
+    },
+    {
+      "question": "Jaka rzeka przepływa przez Warszawę?",
+      "keywords": [
+        "wisł"
+      ]
+    },
+    {
+      "question": "Ile minut ma jedna godzina?",
+      "keywords": [
+        "60",
+        "sześćdziesiąt"
+      ]
+    }
+  ],
+  "translation": [
+    {
+      "en": "Artificial intelligence is changing the world.",
+      "pl": "Sztuczna inteligencja zmienia świat."
+    },
+    {
+      "en": "The meeting was postponed until next Monday.",
+      "pl": "Spotkanie zostało przełożone na przyszły poniedziałek."
+    },
+    {
+      "en": "I would like to book a table for two people.",
+      "pl": "Chciałbym zarezerwować stolik dla dwóch osób."
+    },
+    {
+      "en": "The train to Krakow leaves at seven o'clock.",
+      "pl": "Pociąg do Krakowa odjeżdża o siódmej."
+    },
+    {
+      "en": "Please send me the report by Friday.",
+      "pl": "Proszę przesłać mi raport do piątku."
+    },
+    {
+      "en": "The weather is beautiful today.",
+      "pl": "Dzisiaj jest piękna pogoda."
+    },
+    {
+      "en": "My brother works as a software engineer.",
+      "pl": "Mój brat pracuje jako inżynier oprogramowania."
+    },
+    {
+      "en": "Where is the nearest pharmacy?",
+      "pl": "Gdzie jest najbliższa apteka?"
+    },
+    {
+      "en": "Neural networks learn patterns from data.",
+      "pl": "Sieci neuronowe uczą się wzorców z danych."
+    },
+    {
+      "en": "We are going to the mountains for the weekend.",
+      "pl": "Jedziemy w góry na weekend."
+    },
+    {
+      "en": "The museum is closed on Mondays.",
+      "pl": "Muzeum jest zamknięte w poniedziałki."
+    },
+    {
+      "en": "She has been learning Polish for three years.",
+      "pl": "Ona uczy się polskiego od trzech lat."
+    },
+    {
+      "en": "Can you help me carry this box?",
+      "pl": "Czy możesz pomóc mi nieść to pudło?"
+    },
+    {
+      "en": "The price of electricity has increased significantly.",
+      "pl": "Cena energii elektrycznej znacznie wzrosła."
+    },
+    {
+      "en": "Reading books improves your vocabulary.",
+      "pl": "Czytanie książek wzbogaca słownictwo."
+    }
+  ],
+  "summarization": [
+    {
+      "text": "The city council approved a new plan on Tuesday to expand public transport. The plan includes three new tram lines, more frequent buses and a bike-sharing system. Officials say the project will cost 2 billion dollars and should be finished by 2030. Critics argue that the money should rather be spent on repairing existing roads.",
+      "summary": "The city council approved a 2 billion dollar public transport plan with new tram lines, more buses and bike sharing by 2030."
+    },
+    {
+      "text": "Scientists have discovered a new species of frog in the rainforests of Ecuador. The tiny amphibian, measuring less than two centimetres, has bright orange skin that warns predators it is poisonous. Researchers found only a few dozen individuals and believe the species is already endangered because of deforestation in the region.",
+      "summary": "A new tiny poisonous orange frog species was discovered in Ecuador and is already endangered by deforestation."
+    },
+    {
+      "text": "A major technology company announced on Monday that it will cut 5,000 jobs worldwide. The company said the decision was caused by slowing sales of smartphones and rising production costs. Most of the layoffs will affect marketing and administrative staff, while investment in artificial intelligence research will continue to grow.",
+      "summary": "A technology company will cut 5,000 jobs due to slowing smartphone sales but keep investing in AI research."
+    },
+    {
+      "text": "The national football team won the championship final on Sunday evening after a dramatic penalty shootout. The match ended 1-1 after extra time, and the goalkeeper saved two penalties. Thousands of fans celebrated in the streets of the capital until early morning, and the players will be welcomed at a parade on Wednesday.",
+      "summary": "The national football team won the championship final on penalties after a 1-1 draw, sparking celebrations."
+    },
+    {
+      "text": "Heavy rain caused flooding in several towns in the south of the country over the weekend. Hundreds of residents were evacuated and many roads were closed. Firefighters worked through the night to pump water out of houses. The government has promised financial help for families whose homes were damaged.",
+      "summary": "Heavy rain flooded southern towns, forcing hundreds of evacuations, and the government promised help to affected families."
+    },
+    {
+      "text": "A new study shows that people who walk at least 8,000 steps a day have a lower risk of heart disease. The researchers followed more than 20,000 adults for ten years. They found that the benefits increased with the number of steps, but even short daily walks made a measurable difference.",
+      "summary": "A ten-year study of 20,000 adults found that walking 8,000 steps a day lowers the risk of heart disease."
+    },
+    {
+      "text": "The central bank decided on Wednesday to keep interest rates unchanged at 5.75 percent. The bank's governor said inflation is falling more slowly than expected and that it is too early to lower rates. Economists had expected the decision, although some businesses had hoped for cheaper loans this year.",
+      "summary": "The central bank kept interest rates at 5.75 percent because inflation is falling slowly."
+    },
+    {
+      "text": "An electric car manufacturer opened its first European factory near Berlin. The plant will produce up to 500,000 vehicles per year and employ around 12,000 people. Environmental groups protested against the factory because of its high water consumption in a region that already suffers from droughts.",
+      "summary": "An electric car maker opened a factory near Berlin for 500,000 cars a year despite environmental protests over water use."
+    },
+    {
+      "text": "The space agency successfully launched a new telescope designed to observe distant galaxies. The telescope will travel 1.5 million kilometres from Earth and begin collecting data in six months. Astronomers hope it will help explain how the first stars and galaxies formed after the Big Bang.",
+      "summary": "A new space telescope was launched to study distant galaxies and the formation of the first stars."
+    },
+    {
+      "text": "A popular restaurant chain announced that it will remove plastic straws and cups from all its locations by the end of the year. The company will replace them with paper and reusable alternatives. The chain said customers had asked for more environmentally friendly options and that the change will reduce plastic waste by 300 tonnes annually.",
+      "summary": "A restaurant chain will replace plastic straws and cups with paper and reusable ones, cutting 300 tonnes of waste a year."
+    },
+    {
+      "text": "The university launched a free online course in data science that has already attracted 50,000 students from more than 100 countries. The course covers statistics, programming in Python and machine learning. Students who complete all assignments will receive a certificate signed by the university.",
+      "summary": "A university's free online data science course attracted 50,000 students from over 100 countries."
+    },
+    {
+      "text": "Doctors warned about a strong flu season after the number of infections doubled in two weeks. Hospitals in large cities reported a shortage of beds for patients with respiratory problems. Health officials recommended vaccination, especially for elderly people and children, and asked people with symptoms to stay at home.",
+      "summary": "Flu infections doubled in two weeks, filling hospitals, and officials urged vaccination for the elderly and children."
+    },
+    {
+      "text": "A young pianist from Poland won the international Chopin competition in Warsaw. The 22-year-old impressed the jury with her interpretation of the Piano Concerto in E minor. She will receive a prize of 60,000 euros and the opportunity to perform with leading orchestras around the world.",
+      "summary": "A 22-year-old Polish pianist won the international Chopin competition in Warsaw and a 60,000 euro prize."
+    },
+    {
+      "text": "The government announced a plan to build two nuclear power plants by 2040. The plants should provide around 20 percent of the country's electricity and help reduce coal consumption. The project will be financed partly by the state and partly by foreign investors, and the first construction works are planned for next year.",
+      "summary": "The government plans two nuclear power plants by 2040 to supply 20 percent of electricity and reduce coal use."
+    },
+    {
+      "text": "A cyberattack disrupted the online systems of a large hospital for three days. Doctors had to use paper documents, and some planned operations were postponed. The hospital said that patient data was not stolen, but the police are investigating the attack together with cybersecurity experts.",
+      "summary": "A cyberattack shut down a hospital's systems for three days, delaying operations, and police are investigating."
+    }
+  ],
+  "context_qa": [
+    {
+      "context": "Python jest językiem programowania wysokiego poziomu, stworzonym przez Guido van Rossuma. Jego pierwsza publiczna wersja została wydana w 1991 roku.",
+      "question": "Kto stworzył język Python?",
+      "answers": [
+        "Guido van Rossum",
+        "Guido van Rossuma"
+      ]
+    },
+    {
+      "context": "Python jest językiem programowania wysokiego poziomu, stworzonym przez Guido van Rossuma. Jego pierwsza publiczna wersja została wydana w 1991 roku.",
+      "question": "W którym roku wydano pierwszą wersję Pythona?",
+      "answers": [
+        "1991",
+        "w 1991 roku",
+        "1991 roku"
+      ]
+    },
+    {
+      "context": "Wisła jest najdłuższą rzeką w Polsce. Ma około 1047 kilometrów długości i uchodzi do Morza Bałtyckiego w okolicach Gdańska.",
+      "question": "Ile kilometrów długości ma Wisła?",
+      "answers": [
+        "1047",
+        "około 1047 kilometrów",
+        "1047 kilometrów"
+      ]
+    },
+    {
+      "context": "Wisła jest najdłuższą rzeką w Polsce. Ma około 1047 kilometrów długości i uchodzi do Morza Bałtyckiego w okolicach Gdańska.",
+      "question": "Do jakiego morza uchodzi Wisła?",
+      "answers": [
+        "Morza Bałtyckiego",
+        "Morze Bałtyckie",
+        "Bałtyk"
+      ]
+    },
+    {
+      "context": "Maria Skłodowska-Curie była fizyczką i chemiczką. Jako pierwsza osoba w historii otrzymała dwie Nagrody Nobla: z fizyki w 1903 roku i z chemii w 1911 roku.",
+      "question": "W którym roku Maria Skłodowska-Curie otrzymała Nagrodę Nobla z chemii?",
+      "answers": [
+        "1911",
+        "w 1911 roku",
+        "1911 roku"
+      ]
+    },
+    {
+      "context": "Maria Skłodowska-Curie była fizyczką i chemiczką. Jako pierwsza osoba w historii otrzymała dwie Nagrody Nobla: z fizyki w 1903 roku i z chemii w 1911 roku.",
+      "question": "Ile Nagród Nobla otrzymała Maria Skłodowska-Curie?",
+      "answers": [
+        "dwie",
+        "2",
+        "dwie Nagrody Nobla"
+      ]
+    },
+    {
+      "context": "Mount Everest to najwyższy szczyt Ziemi. Wznosi się na wysokość 8849 metrów nad poziomem morza i leży w Himalajach na granicy Nepalu i Chin.",
+      "question": "Jak wysoki jest Mount Everest?",
+      "answers": [
+        "8849 metrów",
+        "8849",
+        "8849 metrów nad poziomem morza"
+      ]
+    },
+    {
+      "context": "Mount Everest to najwyższy szczyt Ziemi. Wznosi się na wysokość 8849 metrów nad poziomem morza i leży w Himalajach na granicy Nepalu i Chin.",
+      "question": "W jakich górach leży Mount Everest?",
+      "answers": [
+        "w Himalajach",
+        "Himalaje",
+        "Himalajach"
+      ]
+    },
+    {
+      "context": "Mikołaj Kopernik urodził się w 1473 roku w Toruniu. W dziele „O obrotach sfer niebieskich” przedstawił heliocentryczny model Układu Słonecznego.",
+      "question": "Gdzie urodził się Mikołaj Kopernik?",
+      "answers": [
+        "w Toruniu",
+        "Toruń",
+        "Toruniu"
+      ]
+    },
+    {
+      "context": "Mikołaj Kopernik urodził się w 1473 roku w Toruniu. W dziele „O obrotach sfer niebieskich” przedstawił heliocentryczny model Układu Słonecznego.",
+      "question": "Jaki model Układu Słonecznego przedstawił Kopernik?",
+      "answers": [
+        "heliocentryczny",
+        "heliocentryczny model",
+        "model heliocentryczny"
+      ]
+    },
+    {
+      "context": "Firma Apple została założona w 1976 roku przez Steve'a Jobsa, Steve'a Wozniaka i Ronalda Wayne'a. Siedziba firmy znajduje się w Cupertino w Kalifornii.",
+      "question": "W którym roku założono firmę Apple?",
+      "answers": [
+        "1976",
+        "w 1976 roku",
+        "1976 roku"
+      ]
+    },
+    {
+      "context": "Firma Apple została założona w 1976 roku przez Steve'a Jobsa, Steve'a Wozniaka i Ronalda Wayne'a. Siedziba firmy znajduje się w Cupertino w Kalifornii.",
+      "question": "Gdzie znajduje się siedziba firmy Apple?",
+      "answers": [
+        "w Cupertino",
+        "Cupertino",
+        "w Cupertino w Kalifornii",
+        "Cupertino w Kalifornii"
+      ]
+    },
+    {
+      "context": "Transformer to architektura sieci neuronowej zaproponowana w 2017 roku w artykule „Attention Is All You Need”. Jej kluczowym elementem jest mechanizm self-attention.",
+      "question": "W którym roku zaproponowano architekturę Transformer?",
+      "answers": [
+        "2017",
+        "w 2017 roku",
+        "2017 roku"
+      ]
+    },
+    {
+      "context": "Transformer to architektura sieci neuronowej zaproponowana w 2017 roku w artykule „Attention Is All You Need”. Jej kluczowym elementem jest mechanizm self-attention.",
+      "question": "Jaki mechanizm jest kluczowym elementem Transformera?",
+      "answers": [
+        "self-attention",
+        "mechanizm self-attention"
+      ]
+    },
+    {
+      "context": "Fryderyk Chopin był polskim kompozytorem i pianistą. Urodził się w 1810 roku w Żelazowej Woli, a zmarł w 1849 roku w Paryżu.",
+      "question": "Gdzie zmarł Fryderyk Chopin?",
+      "answers": [
+        "w Paryżu",
+        "Paryż",
+        "Paryżu"
+      ]
+    },
+    {
+      "context": "Fryderyk Chopin był polskim kompozytorem i pianistą. Urodził się w 1810 roku w Żelazowej Woli, a zmarł w 1849 roku w Paryżu.",
+      "question": "W którym roku urodził się Chopin?",
+      "answers": [
+        "1810",
+        "w 1810 roku",
+        "1810 roku"
+      ]
+    },
+    {
+      "context": "Księżyc jest jedynym naturalnym satelitą Ziemi. Średnia odległość Księżyca od Ziemi wynosi około 384 400 kilometrów.",
+      "question": "Jaka jest średnia odległość Księżyca od Ziemi?",
+      "answers": [
+        "około 384 400 kilometrów",
+        "384 400 kilometrów",
+        "384 400"
+      ]
+    },
+    {
+      "context": "Księżyc jest jedynym naturalnym satelitą Ziemi. Średnia odległość Księżyca od Ziemi wynosi około 384 400 kilometrów.",
+      "question": "Czym jest Księżyc?",
+      "answers": [
+        "jedynym naturalnym satelitą Ziemi",
+        "naturalnym satelitą Ziemi",
+        "satelitą Ziemi",
+        "naturalny satelita Ziemi"
+      ]
+    },
+    {
+      "context": "Pierwszy lot braci Wright odbył się 17 grudnia 1903 roku w Kitty Hawk. Samolot przeleciał wtedy 37 metrów w ciągu 12 sekund.",
+      "question": "Ile metrów przeleciał samolot braci Wright w pierwszym locie?",
+      "answers": [
+        "37 metrów",
+        "37"
+      ]
+    },
+    {
+      "context": "Pierwszy lot braci Wright odbył się 17 grudnia 1903 roku w Kitty Hawk. Samolot przeleciał wtedy 37 metrów w ciągu 12 sekund.",
+      "question": "Gdzie odbył się pierwszy lot braci Wright?",
+      "answers": [
+        "w Kitty Hawk",
+        "Kitty Hawk"
+      ]
+    },
+    {
+      "context": "Uniwersytet Jagielloński w Krakowie został założony w 1364 roku przez króla Kazimierza Wielkiego. Jest najstarszą uczelnią w Polsce.",
+      "question": "Kto założył Uniwersytet Jagielloński?",
+      "answers": [
+        "Kazimierz Wielki",
+        "król Kazimierz Wielki",
+        "króla Kazimierza Wielkiego",
+        "Kazimierza Wielkiego"
+      ]
+    },
+    {
+      "context": "Uniwersytet Jagielloński w Krakowie został założony w 1364 roku przez króla Kazimierza Wielkiego. Jest najstarszą uczelnią w Polsce.",
+      "question": "Która uczelnia jest najstarsza w Polsce?",
+      "answers": [
+        "Uniwersytet Jagielloński",
+        "Uniwersytet Jagielloński w Krakowie"
+      ]
+    },
+    {
+      "context": "Woda wrze w temperaturze 100 stopni Celsjusza przy ciśnieniu normalnym. Zamarza natomiast w temperaturze 0 stopni Celsjusza.",
+      "question": "W jakiej temperaturze zamarza woda?",
+      "answers": [
+        "0 stopni Celsjusza",
+        "0",
+        "w temperaturze 0 stopni Celsjusza"
+      ]
+    },
+    {
+      "context": "Woda wrze w temperaturze 100 stopni Celsjusza przy ciśnieniu normalnym. Zamarza natomiast w temperaturze 0 stopni Celsjusza.",
+      "question": "W jakiej temperaturze wrze woda przy ciśnieniu normalnym?",
+      "answers": [
+        "100 stopni Celsjusza",
+        "100",
+        "w temperaturze 100 stopni Celsjusza"
+      ]
+    },
+    {
+      "context": "Robert Lewandowski jest polskim piłkarzem grającym na pozycji napastnika. W 2014 roku przeszedł z Borussii Dortmund do Bayernu Monachium, a w 2022 roku do FC Barcelony.",
+      "question": "Na jakiej pozycji gra Robert Lewandowski?",
+      "answers": [
+        "napastnika",
+        "napastnik",
+        "na pozycji napastnika"
+      ]
+    },
+    {
+      "context": "Robert Lewandowski jest polskim piłkarzem grającym na pozycji napastnika. W 2014 roku przeszedł z Borussii Dortmund do Bayernu Monachium, a w 2022 roku do FC Barcelony.",
+      "question": "Do jakiego klubu Lewandowski przeszedł w 2022 roku?",
+      "answers": [
+        "FC Barcelony",
+        "FC Barcelona",
+        "Barcelony",
+        "Barcelona"
+      ]
+    },
+    {
+      "context": "Internet powstał z projektu ARPANET, uruchomionego w 1969 roku przez Departament Obrony Stanów Zjednoczonych. Pierwsza wiadomość została przesłana między dwoma uniwersytetami w Kalifornii.",
+      "question": "Z jakiego projektu powstał Internet?",
+      "answers": [
+        "ARPANET",
+        "z projektu ARPANET"
+      ]
+    },
+    {
+      "context": "Internet powstał z projektu ARPANET, uruchomionego w 1969 roku przez Departament Obrony Stanów Zjednoczonych. Pierwsza wiadomość została przesłana między dwoma uniwersytetami w Kalifornii.",
+      "question": "Kto uruchomił projekt ARPANET?",
+      "answers": [
+        "Departament Obrony Stanów Zjednoczonych",
+        "Departament Obrony USA"
+      ]
+    },
+    {
+      "context": "Pszczoły miodne żyją w rodzinach liczących nawet 60 tysięcy osobników. Na czele rodziny stoi królowa, która może złożyć do 2000 jaj dziennie.",
+      "question": "Ile jaj dziennie może złożyć królowa pszczół?",
+      "answers": [
+        "do 2000",
+        "2000",
+        "do 2000 jaj",
+        "2000 jaj"
+      ]
+    },
+    {
+      "context": "Pszczoły miodne żyją w rodzinach liczących nawet 60 tysięcy osobników. Na czele rodziny stoi królowa, która może złożyć do 2000 jaj dziennie.",
+      "question": "Kto stoi na czele rodziny pszczół?",
+      "answers": [
+        "królowa"
+      ]
+    },
+    {
+      "context": "Morskie Oko to największe jezioro w Tatrach. Leży na wysokości 1395 metrów nad poziomem morza w Dolinie Rybiego Potoku.",
+      "question": "Na jakiej wysokości leży Morskie Oko?",
+      "answers": [
+        "1395 metrów nad poziomem morza",
+        "1395 metrów",
+        "1395",
+        "na wysokości 1395 metrów nad poziomem morza"
+      ]
+    },
+    {
+      "context": "Morskie Oko to największe jezioro w Tatrach. Leży na wysokości 1395 metrów nad poziomem morza w Dolinie Rybiego Potoku.",
+      "question": "W jakiej dolinie leży Morskie Oko?",
+      "answers": [
+        "w Dolinie Rybiego Potoku",
+        "Dolina Rybiego Potoku",
+        "Dolinie Rybiego Potoku"
+      ]
+    }
+  ],
+  "attention_pairs": [
+    {
+      "word": "zamek",
+      "sentences": [
+        "Zwiedziliśmy zabytkowy zamek.",
+        "Mechanik wymienił uszkodzony zamek."
+      ]
+    },
+    {
+      "word": [
+        "go",
+        "ją"
+      ],
+      "sentences": [
+        "Anna kupiła książkę i album. Otworzyła go.",
+        "Anna kupiła album i książkę. Otworzyła ją."
+      ]
+    },
+    {
+      "word": "bez",
+      "sentences": [
+        "Na łące zakwitł fioletowy bez.",
+        "Wyszedł z domu bez kurtki."
+      ]
+    }
+  ],
+  "generation_prompts": [
+    {
+      "prompt": "Napisz krótki opis Krakowa dla turysty.",
+      "keywords": [
+        "wawel",
+        "rynek",
+        "wisł",
+        "sukienn",
+        "kazimierz",
+        "zamek"
+      ]
+    },
+    {
+      "prompt": "Wyjaśnij prostymi słowami, czym jest fotosynteza.",
+      "keywords": [
+        "światł",
+        "tlen",
+        "dwutlen",
+        "chlorofil",
+        "glukoz",
+        "rośli"
+      ]
+    },
+    {
+      "prompt": "Opisz zalety pracy zdalnej.",
+      "keywords": [
+        "dojazd",
+        "czas",
+        "elastyczn",
+        "dom",
+        "oszczędn"
+      ]
+    }
+  ]
+}

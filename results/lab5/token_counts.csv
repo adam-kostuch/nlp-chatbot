@@ -1,0 +1,23 @@
+tekst,język,słowa,HerBERT,XLM-R,Qwen2.5,mT0,Marian,BART
+Warszawa jest stolicą Polski.,pl,4,5,7,10,7,7,12
+Warsaw is the capital of Poland.,en,6,10,8,8,8,7,8
+Konstantynopolitańczykowianeczka to jedno z n,pl,7,16,20,27,20,30,38
+Pneumonoultramicroscopicsilicovolcanoconiosis,en,8,31,24,25,20,23,23
+"Pacjentowi podano 2,5 mg bisoprololu i zaleco",pl,12,21,23,31,24,30,39
+The patient received 2.5 mg of bisoprolol and,en,15,33,19,24,19,19,21
+Przetwarzanie języka naturalnego wykorzystuje,pl,8,14,15,20,18,28,31
+Natural language processing uses Transformer ,en,7,21,13,8,10,9,9
+"Cena: 1 299,99 zł (rabat -15%) — oferta ważna",pl,12,26,21,38,23,27,32
+"Price: $1,299.99 (discount -15%) — offer vali",en,9,32,22,33,20,23,25
+"Zażółć gęślą jaźń, a źdźbło trawy niech połys",pl,10,22,31,33,32,34,48
+The quick brown fox jumps over the lazy dog i,en,12,23,18,13,17,14,13
+Mechanizm self-attention oblicza wagi dla każ,pl,8,16,19,19,19,24,26
+The self-attention mechanism computes weights,en,10,26,18,13,16,18,15
+Wyślij e-mail na adres jan.kowalski@example.c,pl,8,25,24,25,22,29,30
+Send an e-mail to jan.kowalski@example.com be,en,8,25,22,20,20,21,22
+Elektroencefalografia i immunohistochemia to ,pl,7,17,18,24,17,25,28
+Electroencephalography and immunohistochemist,en,7,27,18,16,15,14,16
+def podziel(tekst): return tekst.lower().spli,pl,7,29,22,21,18,26,23
+def tokenize(text): return text.lower().split,en,7,33,23,18,19,21,19
+Najprawdopodobniej nieodwracalne zmiany klima,pl,7,12,21,37,24,38,49
+Probably irreversible climate changes will fo,en,8,29,16,11,17,11,10

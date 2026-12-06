@@ -1,0 +1,9 @@
+model,architektura,parametry [M],warstwy,głowy,tokenizer,kontekst,pozycje,trening,zastosowania
+HerBERT,Encoder-only,124,12,12,"BPE, słownik 50000",514,"absolutne, uczone",MLM (całe słowa) + SSO na polskich korpusach,"MLM, klasyfikacja, NER po polsku"
+HerBERT-sentiment,Encoder-only,124,12,12,"BPE, słownik 50000",514,"absolutne, uczone",HerBERT dostrojony do sentymentu (3 klasy),klasyfikacja sentymentu
+XLM-R-QA,Encoder-only,277,12,12,"Unigram, słownik 250002",514,"absolutne, uczone","MLM na 100 językach, potem SQuAD 2.0",ekstrakcyjne QA
+Qwen2.5-0.5B,Decoder-only,494,24,14,"BPE, słownik 151665",32768,RoPE (rotacyjne),przewidywanie następnego tokenu + dostrajanie instrukcyjne,"czat, generowanie, QA"
+Qwen2.5-1.5B,Decoder-only,1544,28,12,"BPE, słownik 151665",32768,RoPE (rotacyjne),"jak Qwen2.5-0.5B, większy model","czat, generowanie, QA"
+mT0-base,Encoder–Decoder,582,12 + 12,12,"Unigram, słownik 250100",bez limitu (trening 1024),względne (relative bias),span corruption (mT5) + zadania z promptami xP3,"QA, streszczanie, zadania z promptem"
+Marian-en-pl,Encoder–Decoder,78,6 + 6,8,"SentencePiece, słownik 65001",512,sinusoidalne,tłumaczenie na korpusach równoległych OPUS,tłumaczenie EN→PL
+DistilBART-CNN,Encoder–Decoder,306,12 + 6,16,"BPE, słownik 50265",1024,"absolutne, uczone",odszumianie tekstu (BART) + streszczanie CNN/DailyMail,streszczanie EN

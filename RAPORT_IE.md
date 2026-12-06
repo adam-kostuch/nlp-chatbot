@@ -63,6 +63,11 @@ Cały proces z cache Wikidata zajmuje 4 ms na tekst z regułami, 6 ms ze spaCy i
 - Błąd: „Wisły” (miasto) zostało połączone z rzeką.
 - Błąd: lematyzator zwraca „Płocko” i „Uniwersytet Jagiellońskiego”, przez co linkowanie zawodzi.
 - Błąd: organizacja w poprzednim zdaniu daje `organization = null`.
+- Błąd NER: spaCy oznacza „Amazon”, „Tesla” i „Asseco Poland” jako PER, „Agrobudzie” jako LOC, a przymiotniki „izraelską” i „serbskiego” jako LOC.
+- Błąd NER: spaCy dokleja do nazw sąsiednie słowa („Spółka Polpharma”, „Zarząd Budimeksu”), a reguły nie znają nazw spoza słownika („Perrigo”, „Bukareszcie”).
+- Błąd relacji: w *„Omega Pharma, belgijski producent leków bez recepty, została przejęta przez Perrigo”* encje są za daleko od siebie (limit 45 znaków), więc nie ma relacji `przejęła`.
+- Błąd relacji: w *„Studio CD Projekt Red z siedzibą w Warszawie…”* spaCy dzieli zdanie po „CD”, więc nie ma relacji `siedziba_w`.
+- Błąd relacji przez NER: spaCy nie znajduje „DataLeaf” ani „Formula Systems”, więc znikają relacje `pracuje_w` i `przejęła`.
 
 ## Odpowiedzi na pytania
 

@@ -1,0 +1,23 @@
+pytanie,akcja,narzędzia,liczba wywołań,czas [s],odpowiedź
+Co oznacza skrót FPS w grach komputerowych?,DIRECT_ANSWER,-,0,14.0,FPS to klatki na sekundę.
+Jakie gry RPG kosztują mniej niż 200 zł i mają metascore co najmniej 90?,DATABASE_QUERY,query_database,1,24.5,"Gry RPG kosztujące mniej niż 200 zł z metascore co najmniej 90:  
+1. **Wiedźmin 3: Dziki Gon** – 99 zł, metascore 93  
+2. **Disco Elysium** – 143 zł, metascore 91  
+3. **The Elder Scrolls V: Skyrim** – 169 zł, metascore 94"
+Porównaj Wiedźmina 3 i Elden Ring oraz podaj średni metascore wszystkich gier RPG.,DATABASE_QUERY,"compare_records, calculate_statistics",2,71.8,"Porównanie:  
+- **Elden Ring**: metascore 96, cena 249 PLN, czas gry 100h, sprzedaż 28,6 mln  
+- **Wiedźmina 3**: metascore 93, cena 99 PLN, czas gry 103h, sprzedaż 50 mln  
+**Różnice**: Elden Ring jest o 3 punkty wyższy w metascore, droższy o 150 PLN, ma krótszy czas gry (o 3h) oraz obsługuje multiplayer.  
+
+Średni metascore wszystkich gier RPG: **91,38**."
+Szukam mrocznej gry o przetrwaniu w mrozie z trudnymi decyzjami moralnymi.,SEMANTIC_SEARCH,semantic_search,1,36.4,"Najlepsza propozycja: **Frostpunk** (2018).  
+**Uzasadnienie**: Gra z konkretnym fołtem ""mrozu"" (zamarznięty świat steampunkowy), wymaga przetrwania w ekstremalnych warunkach klimatycznych oraz podstawowych decyzji moralnych (np. czy wykorzystywać dzieci do produkcji, jak rozdawać jedzenie). Najlepiej pasuje do opisu ""mrocznej gry o przetrwaniu w mrozie z trudnymi decyzjami moralnymi"".  
+
+*Dlaczego nie inne?*  
+- **This War of Mine** (2014): Skupia się na wojennym przetrwaniu, ale nie ma kluczowego elementu ""mrozu"".  
+- **Baldur's Gate 3** (2023): RPG z bogatymi decyzjami, ale nie dotyczy warunków chłodnych."
+Sprawdź w Wikipedii informacje o studiu CD Projekt Red i wypisz ich gry z naszej bazy.,TOOL_CALL,"get_external_data, query_database",2,58.6,"Studium CD Projekt Red w naszej bazie ma gry:  
+- Wiedźmin 3: Dziki Gon  
+- Cyberpunk 2077"
+Powiedz coś o tamtej grze.,CLARIFICATION,-,0,15.9,"Czy mógłbym zapytać, o której grze chodzi? Proszę podać tytuł, gatunek, cenę lub klimat, by pomóc Ci lepiej."
+Ile kosztuje GTA VI i jaki ma metascore w naszej bazie?,DATABASE_QUERY,get_document,1,14.3,"Gra ""GTA VI"" nie znajduje się w naszej bazie danych. W systemie nie ma rekordu dla tego tytułu."

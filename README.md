@@ -117,23 +117,34 @@ Macierze pomyłek, metryki dla każdej klasy, walidacja na własnych zdaniach i 
 
 ---
 
-# Discord Sentiment Bot (RNN, LSTM, GRU)
+# Discord Bot – Sentyment (RNN, LSTM, GRU) + Agent AI (Gry komputerowe)
 
-Bot Discord, który ocenia sentyment angielskiego tekstu (negatywny / neutralny / pozytywny) trzema własnymi sieciami rekurencyjnymi wytrenowanymi w PyTorch. Nie korzysta z Transformerów ani zewnętrznych API.
+Bot Discord łączący dwa zadania:
+1. Analiza sentymentu angielskiego tekstu trzema własnymi sieciami RNN/LSTM/GRU w PyTorch (`TweetEval`).
+2. **Agentic AI Chatbot o grach komputerowych**: model decyzyjny (`qwen3:0.6b`, router JSON), główny LLM z Function Calling (`qwen3:4b` w Ollama), baza strukturalna **DuckDB**, wyszukiwanie semantyczne **ChromaDB** (RAG z `paraphrase-multilingual-MiniLM-L12-v2`) oraz zewnętrzne API **Wikipedii**.
 
 ## Pliki
 
-- `sentiment_bot.ipynb`: dane, tokenizacja, trening RNN/LSTM/GRU, porównanie, eksperymenty i bot Discord.
-- `RAPORT.md`: tabela wyników, macierze pomyłek, eksperymenty, przykłady i wnioski.
-- `models/`: zapisane wagi (`rnn.pt`, `lstm.pt`, `gru.pt`), słownik (`vocab.json`) oraz czasy treningu (`train_times.json`).
+- `sentiment_bot.ipynb`: cały kod – sieci RNN/LSTM/GRU, baza gier (DuckDB + ChromaDB), router, narzędzia Function Calling, testy i bot Discord.
+- `data/games.json`: zbiór 35 gier komputerowych (parametry liczbowe i opisy po polsku).
+- `RAPORT.md`: raport z analizy sentymentu.
+- `RAPORT_AGENT.md`: raport z części agentowej.
+- `models/`: zapisane wagi RNN/LSTM/GRU (`rnn.pt`, `lstm.pt`, `gru.pt`), słownik (`vocab.json`) oraz czasy treningu (`train_times.json`).
+- `results/agent_router.csv`, `results/agent_tests.csv`: wyniki testów routera i agenta.
 - `report/`: macierze pomyłek.
 
-## Konfiguracja Discorda
+## Konfiguracja Discorda i Ollamy
 
 1. Na [discord.com/developers/applications](https://discord.com/developers/applications) kliknij **New Application**.
 2. W zakładce **Bot** kliknij **Reset Token** i skopiuj token do `DISCORD_TOKEN` w pliku `.env`. Bot nie potrzebuje żadnych „Privileged Gateway Intents”.
 3. W zakładce **OAuth2 → URL Generator** zaznacz scope `bot` i `applications.commands`, a w uprawnieniach **Send Messages**. Otwórz wygenerowany link i dodaj bota do swojego serwera.
 4. W Discordzie włącz **Ustawienia → Zaawansowane → Tryb dewelopera**. Kliknij prawym przyciskiem nazwę serwera, wybierz **Kopiuj ID serwera** i wpisz je do `DISCORD_GUILD_ID`.
+5. Zainstaluj [Ollama](https://ollama.com/) i pobierz dwa lokalne modele:
+
+```bash
+ollama pull qwen3:0.6b
+ollama pull qwen3:4b
+```
 
 ## Uruchomienie
 
@@ -144,22 +155,25 @@ cp .env.example .env      # jeśli jeszcze nie ma; uzupełnij DISCORD_TOKEN i DI
 jupyter notebook sentiment_bot.ipynb
 ```
 
-Uruchom komórki po kolei. Gotowe wagi są w `models/`, więc trening jest pomijany i cały notatnik wykonuje się w kilkanaście sekund. Przedostatnia komórka startuje bota, a ostatnia (`await client.close()`) go zatrzymuje.
+Uruchom komórki po kolei (Ollama musi działać w tle). Gotowe wagi sieci sentymentu są w `models/`, więc trening jest pomijany. Przedostatnia komórka startuje bota Discord, a ostatnia (`await client.close()`) go zatrzymuje.
 
-Żeby wytrenować modele od nowa, ustaw `RETRAIN = True` w pierwszej komórce albo usuń folder `models/`. Trening trwa około 3,5 minuty na CPU.
+Żeby wytrenować modele RNN/LSTM/GRU od nowa, ustaw `RETRAIN = True` w pierwszej komórce albo usuń folder `models/`.
 
 ## Komendy
 
 | Komenda | Opis |
 | --- | --- |
 | `/sentiment <tekst>` | sentyment aktywnego modelu: klasa i pewność |
-| `/model <rnn\|lstm\|gru>` | zmiana aktywnego modelu (wagi są już w pamięci, bez ponownego treningu) |
-| `/compare <tekst>` | wynik i pewność wszystkich trzech modeli oraz informacja, czy są zgodne |
-| `/stats` | wyniki modeli na zbiorze testowym oraz liczniki użycia w bieżącej sesji |
+| `/model <rnn\|lstm\|gru>` | zmiana aktywnego modelu sentymentu |
+| `/compare <tekst>` | porównanie RNN, LSTM i GRU |
+| `/stats` | wyniki modeli sentymentu, stan agenta i liczniki użycia |
+| `/ask <pytanie>` | zapytanie do agenta AI o gry (router → Function Calling: DuckDB, ChromaDB, Wikipedia) |
+| `/router <pytanie>` | podgląd decyzji JSON z modelu decyzyjnego (`qwen3:0.6b`) |
+| `/games` | podsumowanie bazy gier (liczba tytułów, gatunki, dostępne narzędzia) |
 
 Bot przetwarza tylko tekst wpisany w komendzie. Nie czyta innych wiadomości (nie ma uprawnienia *Message Content*) i nie zapisuje historii; `/stats` przechowuje wyłącznie liczniki.
 
-## Wyniki (zbiór testowy TweetEval, 12 284 tweety)
+## Wyniki (sentyment – TweetEval, 12 284 tweety)
 
 | Model | Accuracy | Precision | Recall | F1 (macro) | Trening [s] | Predykcja [ms] |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -167,7 +181,7 @@ Bot przetwarza tylko tekst wpisany w komendzie. Nie czyta innych wiadomości (ni
 | **LSTM** | **0.585** | **0.577** | 0.579 | **0.577** | 96 | 0.39 |
 | GRU | 0.577 | 0.565 | **0.582** | 0.571 | 80 | 0.36 |
 
-Szczegóły i wnioski są w `RAPORT.md`.
+Szczegóły: `RAPORT.md` (sentyment) oraz `RAPORT_AGENT.md` (system agentowy).
 
 ---
 

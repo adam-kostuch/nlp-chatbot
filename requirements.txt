@@ -17,4 +17,6 @@ psutil
 transformers>=5
 sentencepiece
 seaborn
+duckdb
+chromadb
 https://github.com/explosion/spacy-models/releases/download/pl_core_news_sm-3.8.0/pl_core_news_sm-3.8.0-py3-none-any.whl

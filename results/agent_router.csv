@@ -1,0 +1,16 @@
+pytanie,oczekiwana,router,trafiona,czas [s],powód
+Cześć! Co potrafisz zrobić?,DIRECT_ANSWER,DIRECT_ANSWER,True,2.87,Powitanie użytkownika i pytanie o możliwości bota
+"Wyjaśnij, co oznacza skrót FPS w grach.",DIRECT_ANSWER,DIRECT_ANSWER,True,0.72,Ogólna definicja FPS w gier
+Co to jest metroidvania?,DIRECT_ANSWER,DIRECT_ANSWER,True,0.74,Ogólna definicja gatunku gier
+Jakie gry mają metascore co najmniej 95?,DATABASE_QUERY,DATABASE_QUERY,True,0.54,"Filtrowanie gier w bazie po metascore, co najmniej 95"
+Ile gier w bazie ma tryb multiplayer?,DATABASE_QUERY,SEMANTIC_SEARCH,False,2.15,Szukanie gry po trybzie multiplayer
+Które gry CD Projekt Red są w bazie i ile kosztują?,DATABASE_QUERY,DATABASE_QUERY,True,0.55,Filtrowanie gier w bazie po ocenie metascore i koscie
+Szukam mrocznej gry o przetrwaniu podczas wojny albo mrozu.,SEMANTIC_SEARCH,SEMANTIC_SEARCH,True,1.54,Szukanie gry na podstawie tematyki
+Poleć mi grę kooperacyjną dla dwóch osób na kanapę.,SEMANTIC_SEARCH,SEMANTIC_SEARCH,True,0.92,Rekomendacja gry na podstawie stylu rozgrywki
+Chcę zagrać w coś o budowaniu fabryk i automatyzacji.,SEMANTIC_SEARCH,SEMANTIC_SEARCH,True,0.87,Wyszukiwanie gry po stylu rozgrywki
+Pobierz z Wikipedii opis gry Hollow Knight.,TOOL_CALL,TOOL_CALL,True,0.67,Pobranie informacji z zewnętrznego API Wikipedii
+Sprawdź w Wikipedii informacje o firmie Valve i porównaj jej gry z bazy.,TOOL_CALL,DATABASE_QUERY,False,1.07,Wyszukiwanie informacji o firmie w Wikipedii
+Znajdź zewnętrzny opis Baldur's Gate 3 na Wikipedii.,TOOL_CALL,TOOL_CALL,True,0.52,Pobranie informacji z zewnętrznego API Wikipedii
+Gry.,CLARIFICATION,CLARIFICATION,True,0.8,"Zbyt ogólna wiadomość, brak pytania"
+Pomóż mi coś wybrać.,CLARIFICATION,CLARIFICATION,True,0.74,"Brak kryteriów wyboru, potrzeba doprecyzowania"
+Porównaj tamtą grę z tą drugą.,CLARIFICATION,SEMANTIC_SEARCH,False,0.91,Wyszukiwanie gry po stylu rozgrywki
